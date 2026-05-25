@@ -10,6 +10,7 @@ def multiplicar(a: float, b: float) -> float:
     return a * b
 
 if __name__ == "__main__":
+    print("-- Calculadora v1.0 --")
     num1 = float(input("Primer numero: "))
     num2 = float(input("Segundo numero: "))
     result_suma = sumar(num1, num2)
