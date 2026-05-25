@@ -18,4 +18,4 @@ if __name__ == "__main__":
     result_dividir = dividir(num1, num2)
     print(f"Suma: {result_suma}")
     print(f"Restar: {result_resta}")
-    print(f"Restar: {result_dividir}")
+    print(f"Dividir: {result_dividir}")
