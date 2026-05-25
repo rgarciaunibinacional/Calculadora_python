@@ -16,6 +16,7 @@ if __name__ == "__main__":
     print("Bienvendio")
     print(" ")
     print("Inserte numeros")
+    print("Solo numeros no texto")
     num1 = float(input("Primer numero: "))
     num2 = float(input("Segundo numero: "))
     result_suma = sumar(num1, num2)
