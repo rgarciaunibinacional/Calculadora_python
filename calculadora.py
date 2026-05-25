@@ -14,6 +14,7 @@ def multiplicacion(a: float, b: float) -> float:
 
 if __name__ == "__main__":
     print("Bienvendio")
+    print(" ")
     num1 = float(input("Primer numero: "))
     num2 = float(input("Segundo numero: "))
     result_suma = sumar(num1, num2)
